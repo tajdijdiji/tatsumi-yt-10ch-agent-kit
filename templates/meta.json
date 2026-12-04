@@ -1,0 +1,37 @@
+{
+  "channel": "ch01",
+  "title": "",
+  "description": "",
+  "tags": [],
+  "thumbnail_text": "",
+  "title_promise_line": "（タイトルの約束を回収する、台本の中の1文をそのまま貼る）",
+  "original_contribution": "（この動画で足した自分だけの中身を具体的に。20文字以上）",
+  "materials": [
+    {
+      "type": "footage",
+      "source": "自分で撮影",
+      "license": "own",
+      "commentary": "",
+      "share_of_video": 0
+    }
+  ],
+  "ai_usage": {
+    "script_assist": true,
+    "realistic_synthetic_visuals": false,
+    "altered_real_footage": false,
+    "ai_music_main": false,
+    "real_person_made_to_say": false,
+    "real_person_consent": false,
+    "cloned_voice_of": "self"
+  },
+  "altered_content_disclosed": null,
+  "other_creator_names_in_metadata": [],
+  "other_creator_reason": "",
+  "human_review": {
+    "reviewer": "",
+    "reviewed_at": "",
+    "watched_full": false,
+    "notes": ""
+  },
+  "claims_checked": false
+}

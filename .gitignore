@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+secrets/
+__pycache__/
+*.pyc
+.DS_Store
+work/
+*.mp4
+*.mov
+*.wav

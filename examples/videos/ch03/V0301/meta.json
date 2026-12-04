@@ -1,0 +1,31 @@
+{
+  "channel": "ch03",
+  "title": "賃貸の壁に棚をつけて3日で落ちた原因を測ってみた",
+  "description": "失敗した棚を実測しました。耐荷重は使った製品のパッケージ表示です。",
+  "tags": [
+    "DIY",
+    "賃貸",
+    "棚",
+    "石こうボード"
+  ],
+  "thumbnail_text": "3日で落ちた",
+  "title_promise_line": "今日は、落ちた棚を実際に測って、なぜ落ちたのかを数字で確かめます。",
+  "original_contribution": "自宅で実際に落ちた棚の重さと耐荷重を測り、原因と直し方を自分の結果で示した",
+  "materials": [
+    {
+      "type": "footage",
+      "source": "自宅で撮影",
+      "license": "own"
+    }
+  ],
+  "ai_usage": {
+    "script_assist": false
+  },
+  "altered_content_disclosed": false,
+  "human_review": {
+    "reviewer": "Bさん",
+    "reviewed_at": "2026-12-07 20:00",
+    "watched_full": true
+  },
+  "claims_checked": true
+}

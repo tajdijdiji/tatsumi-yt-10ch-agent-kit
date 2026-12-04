@@ -1,0 +1,24 @@
+{
+  "taken_at": "2026-11-28 09:00",
+  "mode": "dry-run",
+  "channels": {
+    "UC_SAMPLE_01": {
+      "title": "",
+      "subscribers": 1180,
+      "views": 171020,
+      "videos": 36
+    },
+    "UC_SAMPLE_02": {
+      "title": "",
+      "subscribers": 398,
+      "views": 38870,
+      "videos": 13
+    },
+    "UC_SAMPLE_03": {
+      "title": "",
+      "subscribers": null,
+      "views": 15010,
+      "videos": 10
+    }
+  }
+}

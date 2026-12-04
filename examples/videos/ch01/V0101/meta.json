@@ -1,0 +1,39 @@
+{
+  "channel": "ch01",
+  "title": "LINEの文字を大きくする方法（教室で一番多かった質問）",
+  "description": "教室でいちばん多かった質問を、自分のスマホの画面録画で実演しました。\n機種やLINEの版によって表示が違うことがあります。",
+  "tags": [
+    "LINE",
+    "文字サイズ",
+    "スマホ",
+    "シニア"
+  ],
+  "thumbnail_text": "LINEの字を大きく",
+  "title_promise_line": "今日の手順でLINEの文字を大きくできます。",
+  "original_contribution": "教室で実際に出た質問をもとに、自分の機種の画面録画で手順と、つまずく所（本体設定との違い）を実演した",
+  "materials": [
+    {
+      "type": "screen",
+      "source": "自分のスマホの画面録画",
+      "license": "own"
+    },
+    {
+      "type": "music",
+      "source": "YouTube オーディオ ライブラリ",
+      "license": "stock-licensed"
+    }
+  ],
+  "ai_usage": {
+    "script_assist": true,
+    "realistic_synthetic_visuals": false,
+    "real_person_made_to_say": false
+  },
+  "altered_content_disclosed": false,
+  "human_review": {
+    "reviewer": "Aさん",
+    "reviewed_at": "2026-12-06 21:10",
+    "watched_full": true,
+    "notes": "機種名を概要欄に足した"
+  },
+  "claims_checked": true
+}

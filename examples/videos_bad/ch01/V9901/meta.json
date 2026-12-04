@@ -1,0 +1,21 @@
+{
+  "channel": "ch01",
+  "title": "【完全版】スマホで絶対に知らないと損する3つのポイント",
+  "description": "",
+  "tags": [],
+  "title_promise_line": "",
+  "original_contribution": "AIで作成",
+  "materials": [
+    {
+      "type": "footage",
+      "source": "ネットで拾った動画",
+      "license": ""
+    }
+  ],
+  "ai_usage": {
+    "realistic_synthetic_visuals": true
+  },
+  "altered_content_disclosed": null,
+  "human_review": {},
+  "claims_checked": false
+}

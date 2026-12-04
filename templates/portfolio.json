@@ -1,0 +1,42 @@
+{
+  "owner_note": "自分の台帳。最初は1chだけ active にする",
+  "review_capacity_minutes_per_week": 180,
+  "channels": [
+    {
+      "id": "ch01",
+      "name": "【チャンネル名】",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "【ジャンル】",
+      "audience": "【誰に向けるか（年代・状況）】",
+      "promise": "【見た人が1本で得られるもの】",
+      "original_elements": [
+        "【自分にしか出せない要素1（自分で撮る・自分の経験・自分のデータなど）】",
+        "【要素2】"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "【チェックする人の名前】",
+      "review_minutes_per_video": 40,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "【語1】",
+        "【語2】",
+        "【語3】"
+      ],
+      "materials_policy": "自分で撮影したもの・権利を確かめた素材のみ",
+      "uses_others_content": false,
+      "commentary_plan": "",
+      "official_rights_note": "",
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    }
+  ]
+}

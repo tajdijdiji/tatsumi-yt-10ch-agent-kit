@@ -1,0 +1,113 @@
+{
+  "owner_note": "わざと NG になるサンプル",
+  "review_capacity_minutes_per_week": 120,
+  "channels": [
+    {
+      "id": "ch01",
+      "name": "スマホ教室【公式】",
+      "handle": "",
+      "youtube_channel_id": "UC_SAMPLE_01",
+      "status": "active",
+      "genre": "シニア向けスマホ操作",
+      "audience": "60代以上・スマホを買ったばかりの人",
+      "promise": "スマホ操作がわかる",
+      "original_elements": [
+        "AI生成の解説動画"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "合成音声",
+      "human_reviewer": "",
+      "review_minutes_per_video": 30,
+      "videos_per_week": 5,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "スマホ",
+        "LINE",
+        "操作",
+        "シニア",
+        "設定"
+      ],
+      "materials_policy": "フリー素材",
+      "uses_others_content": false,
+      "weeks_running": 1,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch02",
+      "name": "シニアのスマホ操作まとめ",
+      "handle": "",
+      "youtube_channel_id": "UC_SAMPLE_02",
+      "status": "active",
+      "genre": "シニア向けスマホ操作",
+      "audience": "60代以上のスマホ初心者",
+      "promise": "スマホ操作がわかる",
+      "original_elements": [
+        "AI生成",
+        "まとめ"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "合成音声",
+      "human_reviewer": "",
+      "review_minutes_per_video": 30,
+      "videos_per_week": 5,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "スマホ",
+        "LINE",
+        "操作",
+        "シニア",
+        "設定"
+      ],
+      "materials_policy": "フリー素材",
+      "uses_others_content": false,
+      "weeks_running": 1,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch03",
+      "name": "名場面チャンネル",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "テレビ番組の名場面",
+      "audience": "番組ファン",
+      "promise": "面白い場面が見られる",
+      "original_elements": [
+        "切り抜き",
+        "BGM"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "有名人の声をAIで再現",
+      "human_reviewer": "Aさん",
+      "review_minutes_per_video": 20,
+      "videos_per_week": 7,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "番組",
+        "名場面",
+        "芸人",
+        "バラエティ",
+        "神回"
+      ],
+      "materials_policy": "テレビ番組の映像",
+      "uses_others_content": true,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "channel": "ch01",
+  "title": "【衝撃】消した写真が戻る！？",
+  "description": "自分のスマホで実際に消して戻しました。",
+  "tags": [
+    "写真",
+    "復元",
+    "スマホ"
+  ],
+  "thumbnail_text": "消した写真 戻せる",
+  "title_promise_line": "写真を消してしまったら、まず「最近削除した項目」を開く。",
+  "original_contribution": "自分のスマホで実際に1枚消して、戻すまでを録画した",
+  "materials": [
+    {
+      "type": "screen",
+      "source": "自分のスマホの画面録画",
+      "license": "own"
+    }
+  ],
+  "ai_usage": {
+    "script_assist": true
+  },
+  "altered_content_disclosed": null,
+  "human_review": {
+    "reviewer": "",
+    "reviewed_at": "",
+    "watched_full": false
+  },
+  "claims_checked": false
+}

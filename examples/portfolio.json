@@ -1,0 +1,369 @@
+{
+  "owner_note": "サンプルです。チャンネル名・人名はすべて架空です",
+  "review_capacity_minutes_per_week": 720,
+  "channels": [
+    {
+      "id": "ch01",
+      "name": "60歳からのスマホ教室",
+      "handle": "",
+      "youtube_channel_id": "UC_SAMPLE_01",
+      "status": "active",
+      "genre": "シニア向けスマホ操作",
+      "audience": "60代以上・スマホを買ったばかりの人",
+      "promise": "1本で操作を1つだけ、つまずく所まで実演して覚えられる",
+      "original_elements": [
+        "自分のスマホ画面を録画して実演",
+        "視聴者の質問コメントから1本作る",
+        "教室で実際に出た質問を使う（本人の許可あり）"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Aさん（オーナー）",
+      "review_minutes_per_video": 40,
+      "videos_per_week": 2,
+      "publish_days": [
+        "火",
+        "金"
+      ],
+      "keywords": [
+        "スマホ",
+        "LINE",
+        "操作",
+        "シニア",
+        "設定"
+      ],
+      "materials_policy": "自分で撮影・録画のみ",
+      "uses_others_content": false,
+      "weeks_running": 12,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch02",
+      "name": "ひとり暮らし固定費みなおし帳",
+      "handle": "",
+      "youtube_channel_id": "UC_SAMPLE_02",
+      "status": "active",
+      "genre": "家計・固定費",
+      "audience": "20〜30代の一人暮らし",
+      "promise": "自分の明細（金額は伏せる）で、見直す順番を手順で見せる",
+      "original_elements": [
+        "自分の契約明細を使った実例（個人情報は伏せる）",
+        "比較は公式サイトの料金ページを画面で示し出典を出す"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Aさん（オーナー）",
+      "review_minutes_per_video": 45,
+      "videos_per_week": 1,
+      "publish_days": [
+        "日"
+      ],
+      "keywords": [
+        "家計",
+        "固定費",
+        "通信費",
+        "保険",
+        "節約"
+      ],
+      "materials_policy": "自分で撮影・公式サイトの画面は出典つき引用",
+      "uses_others_content": false,
+      "weeks_running": 10,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch03",
+      "name": "週末DIY しくじり帳",
+      "handle": "",
+      "youtube_channel_id": "UC_SAMPLE_03",
+      "status": "active",
+      "genre": "住まいのDIY",
+      "audience": "賃貸で初めてDIYする人",
+      "promise": "失敗した所と直し方を、実物を撮って見せる",
+      "original_elements": [
+        "自宅で実際に作って撮影",
+        "失敗の原因を測って数字で示す"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Bさん（手伝い）",
+      "review_minutes_per_video": 40,
+      "videos_per_week": 1,
+      "publish_days": [
+        "水"
+      ],
+      "keywords": [
+        "DIY",
+        "賃貸",
+        "工具",
+        "棚",
+        "壁"
+      ],
+      "materials_policy": "自分で撮影のみ",
+      "uses_others_content": false,
+      "weeks_running": 9,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch04",
+      "name": "自由研究ラボ",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "小学生の自由研究",
+      "audience": "小学生の子をもつ保護者",
+      "promise": "家にある物でできる実験を、失敗例つきで撮る",
+      "original_elements": [
+        "実験を実際に撮影",
+        "安全の注意を毎回入れる",
+        "結果を表ではなく写真で残す"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Bさん（手伝い）",
+      "review_minutes_per_video": 45,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "実験",
+        "夏休み",
+        "工作",
+        "理科",
+        "観察"
+      ],
+      "materials_policy": "自分で撮影のみ",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch05",
+      "name": "中古カメラ実写帳",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "中古カメラのレビュー",
+      "audience": "中古でカメラを買いたい初心者",
+      "promise": "自分で買った個体で撮った写真を見比べる",
+      "original_elements": [
+        "自分で購入した個体で実写",
+        "同じ場所・同じ時刻で撮り比べ"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Aさん（オーナー）",
+      "review_minutes_per_video": 40,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "カメラ",
+        "中古",
+        "レンズ",
+        "作例",
+        "写真"
+      ],
+      "materials_policy": "自分で撮影のみ",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch06",
+      "name": "まちの銭湯さんぽ",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "銭湯・地域紹介",
+      "audience": "銭湯に行ってみたい人",
+      "promise": "撮影許可をもらった銭湯だけを紹介する",
+      "original_elements": [
+        "撮影許可を取った店だけを撮る",
+        "店主へのインタビュー（許可済み）"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Bさん（手伝い）",
+      "review_minutes_per_video": 50,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "銭湯",
+        "サウナ",
+        "下町",
+        "さんぽ",
+        "入浴"
+      ],
+      "materials_policy": "自分で撮影（店の許可書を保存）",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch07",
+      "name": "ベランダ菜園日誌",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "家庭菜園",
+      "audience": "ベランダで野菜を育てたい人",
+      "promise": "同じプランターを週1で撮り続ける成長記録",
+      "original_elements": [
+        "同じ株を定点撮影",
+        "水やり・肥料の記録をそのまま公開"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Aさん（オーナー）",
+      "review_minutes_per_video": 30,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "菜園",
+        "プランター",
+        "野菜",
+        "ベランダ",
+        "肥料"
+      ],
+      "materials_policy": "自分で撮影のみ",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch08",
+      "name": "英語の言いまちがい辞典",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "英会話",
+      "audience": "英語をやり直したい社会人",
+      "promise": "よくある言いまちがいを、自作の例文で直す",
+      "original_elements": [
+        "例文はすべて自作",
+        "講師経験のある人が監修"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "自分の声のAIクローン（本人の声）",
+      "human_reviewer": "Cさん（英語監修）",
+      "review_minutes_per_video": 30,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "英語",
+        "英会話",
+        "発音",
+        "フレーズ",
+        "文法"
+      ],
+      "materials_policy": "自作の例文・自作イラストのみ",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch09",
+      "name": "保護犬しつけ記録",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "犬のしつけ",
+      "audience": "保護犬を迎えた家族",
+      "promise": "うちの犬の練習を、うまくいかない日も含めて記録",
+      "original_elements": [
+        "自分の犬の練習を撮影",
+        "トレーナーに聞いた内容を出典つきで"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "本人の声",
+      "human_reviewer": "Bさん（手伝い）",
+      "review_minutes_per_video": 35,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "犬",
+        "しつけ",
+        "保護犬",
+        "散歩",
+        "トイレ"
+      ],
+      "materials_policy": "自分で撮影のみ",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    },
+    {
+      "id": "ch10",
+      "name": "一次資料で読む明治の暮らし",
+      "handle": "",
+      "youtube_channel_id": "",
+      "status": "planned",
+      "genre": "日本の近代史（暮らし）",
+      "audience": "歴史が好きな大人",
+      "promise": "公開されている一次資料を、出典つきで読み解く",
+      "original_elements": [
+        "パブリックドメインの一次資料を出典つきで使う",
+        "資料ごとに自分の解説と年表を作る"
+      ],
+      "formats": [
+        "長尺 8〜12分"
+      ],
+      "voice": "合成音声（架空のナビ役。実在人物ではないと概要欄に書く）",
+      "human_reviewer": "Cさん（英語監修）",
+      "review_minutes_per_video": 50,
+      "videos_per_week": 1,
+      "publish_days": [
+        "土"
+      ],
+      "keywords": [
+        "明治",
+        "歴史",
+        "資料",
+        "暮らし",
+        "近代"
+      ],
+      "materials_policy": "パブリックドメイン資料のみ（出典と権利表示を保存）",
+      "uses_others_content": false,
+      "weeks_running": 0,
+      "review_backlog": 0,
+      "policy_holds_last_4w": 0
+    }
+  ]
+}
