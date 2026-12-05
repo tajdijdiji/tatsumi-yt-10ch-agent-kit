@@ -172,7 +172,7 @@ ch04を始めていい？
 - plan_week.py：週の制作表
 - originality_check.py：台本どうしの重なり・定型文の比率
 - policy_gate.py：公開前ゲート
-- yt_stats.py：公式 API（channels.list）で数字を取る。--dry-run でキー無しでも試せます
+- yt_stats.py：公式 API（channels.list）で数字を取る。--dry-run でキー無しでも試せます。取った数字は取得から30日で自動で消します（docs/POLICY_RULES.md 6-1）
 - selftest.py：全部の試し運転
 
 見本（examples/）
@@ -228,6 +228,10 @@ selftest で NG が出る
 
 - YouTube 利用規約・コミュニティガイドライン・収益化ポリシーに従ってください。ポリシーは変わるので、3か月に1回は docs/POLICY_RULES.md の公式ページを読み直してください
 - YouTube Data API は、YouTube API サービス利用規約に従って使ってください。このキットは公開されている情報の読み取りだけを行います
+- API で取った数字の扱い（YouTube API サービス デベロッパー ポリシー https://developers.google.com/youtube/terms/developer-policies を 2026-12-05 に原文で確認）
+  - API キーで取る数字は、ログインを通さない「Non-Authorized Data」なので、取得から30日を超えて保存しません（III.E.4.b・d）。yt_stats.py が実行のたびに自動で消します
+  - API の数字から新しい指標を作りません（III.E.4.h）。出すのは API の値と前回からの増減だけ。チャンネルをまたいだ合計・順位も出しません（III.E.2）
+  - 本人が OAuth で許可して取る自分のチャンネルの数字（Analytics）は「Authorized Data」で、30日ごとの許可の確認つきで保存できる別の扱いです。くわしくは docs/POLICY_RULES.md 6-1
 - このキットの点検は最低限の目安です。PASS は規約違反でないことの保証ではありません
 - 収益や再生数を約束するものではありません
 - 見本の数字・チャンネル名・人名はすべて架空です

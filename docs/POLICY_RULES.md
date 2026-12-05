@@ -59,3 +59,32 @@ https://developers.google.com/youtube/v3/docs/channels/list
 - 既定の割り当て：search.list 100回／日、videos.insert 100回／日、その他のエンドポイントは合計 10,000 ユニット／日。太平洋時間の0時にリセット
 - channels.list は1回 1 ユニット。id 指定は1回で最大50チャンネル
 - このキットは channels.list（読むだけ）しか使いません。アップロードの自動化はしません
+
+### 6-1 API で取った数字の保存と計算（YouTube API サービス デベロッパー ポリシー）
+
+確認日: 2026-12-05（下の3ページの英語の原文を開いて確認。ページの「最終更新」は developer-policies が 2026-11-06 UTC、ほか2つが 2026-09-14 UTC）
+根拠 URL
+- デベロッパー ポリシー本文: https://developers.google.com/youtube/terms/developer-policies （III.E.2・III.E.4.b〜d・III.E.4.g・III.E.4.h・III.L・IV 定義）
+- ポリシーの公式ガイド: https://developers.google.com/youtube/terms/developer-policies-guide （「Only offer metrics that are available via YouTube's API services」の節）
+- 派生指標と保存の追加ポリシー: https://developers.google.com/youtube/terms/derived-metrics-policy
+- API サービス利用規約: https://developers.google.com/youtube/terms/api-services-terms-of-service
+
+原文の要点
+- IV 定義: ログイン（User Credentials）無しで取れる API データ＝「Non-Authorized Data」。API キーで取る他チャンネルの再生回数・登録者数・題名などはこれにあたる。本人が OAuth で許可して取るデータ＝「Authorized Data」
+- III.E.4.d: Non-Authorized Data は、必要な分だけ一時的に保存してよいが 30 暦日を超えない。30 日を過ぎたら削除するか取り直す
+- III.E.4.b: 「Non-Authorized Data として取った統計を 30 日を超えて保存してはならない」。例として「チャンネル所有者の許可なく、登録者数を 30 日を超えて保存してはならない」
+- III.E.4.e・f: 保存したデータは今の値に近づける努力をし、表示は最新の値で。過去の値を出すときは「いつの値か」が分かる形で
+- III.E.4.h: API データを独自に計算した似た数字で置き換えない／API データから新しい指標・派生データを作らない。API 以外の数字を並べて出すときは、YouTube のデータではなく自分の製品のものだと、はっきり示す
+- ガイドの禁止例: 独自に計算した平均や比率でチャンネルに独自の「スコア」を付ける／チャンネル間で再生を順位付け・追跡してゲーム化する／ほかのデータと混ぜる。
+  ガイドの「使ってよい」例: API データだけを足す・引く・平均・掛ける・割る程度で組み合わせたもの（例: 再生回数などで並べた上位の動画、増えた・減った登録者数、平均の長さ）。外部のデータは混ぜない
+- III.E.2: API データは、同じコンテンツ所有者（YouTube と契約した所有者）のチャンネル以外は集計しない。YouTube の事業（利用・収益など）を推し量る目的で集計しない
+- III.L と追加ポリシー: 派生指標を作ることや、統計を最長 36 か月保存できる特例は、監査を受けて申請し、承認された開発者だけ。このキットの利用者は承認を受けていない前提で作っています
+
+このキットでの扱い（2026-12-05 に見直しました）
+- yt_stats.py は API キーで channels.list を呼ぶので、自分のチャンネルでも、ログイン（OAuth）を通さずに取った数字＝「Non-Authorized Data」として扱います（IV 定義）
+  - 「自分のチャンネルだから長く保存してよい」となるのは、本人が OAuth で許可して取った Authorized Data のとき（III.E.4.b）。このキットの取り方はそれにあたらないので、安全側で他チャンネルと同じ30日ルールにしています
+- 保存は取得から30日まで。yt_stats.py は実行のたびに、取得から30日を過ぎた snapshots/*.json（API で取ったもの）を消し、比べる相手も30日以内の記録だけにします
+- 出すのは API の値と「前回からの増減」だけ。増減は公式ガイドが「使ってよい」例に挙げる「増えた・減った登録者数」の範囲で、レポートにこのキットの計算だと明記しています
+- チャンネルをまたいだ合計・平均・順位は出しません（III.E.2 は、YouTube と契約したコンテンツ所有者のチャンネル以外の集計を認めていないため。ガイドもチャンネル間の順位付けを禁止例に挙げている）
+- 30日より長い推移を見たいときは、各チャンネルの YouTube Studio（またはログインして使う YouTube Analytics API）で見ます。Studio の画面や書き出した CSV は API データではないので、このポリシーの対象外です
+- 他人のチャンネルの数字は、このキットでは取りません

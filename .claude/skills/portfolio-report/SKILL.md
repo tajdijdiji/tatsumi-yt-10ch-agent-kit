@@ -20,6 +20,8 @@ python3 scripts/yt_stats.py --portfolio <台帳の絶対パス> --snapshots <作
 - channels.list は1回 1 ユニット。id 指定は1回で最大50チャンネル。既定の割り当ては、その他のエンドポイント合計で 10,000 ユニット／日
 - 登録者数は上3桁に丸められる。非公開設定のチャンネルは登録者数が返らない
 - 動画ごとの再生時間・クリック率などは、YouTube Studio か YouTube Analytics API（OAuth が必要）で見る
+- API キーで取った数字は取得から30日で消える（YouTube API デベロッパー ポリシー III.E.4.b・d。docs/POLICY_RULES.md 6-1）。増減は30日以内の記録とだけ比べる
+- チャンネルをまたいだ合計・順位・比率は作らない（同 III.E.2・III.E.4.h）
 
 ## 伝え方
 - 取った時刻を必ず添える

@@ -37,6 +37,11 @@ def main():
     snaps = os.path.join(tmp, "snapshots")
     shutil.copytree(os.path.join(E, "output", "snapshots"), snaps)
     pf = os.path.join(E, "portfolio.json")
+    # YouTube API デベロッパー ポリシー III.E.4.b・d：取得から30日を過ぎた API の数字は消える
+    old_api = os.path.join(snaps, "2026-01-01_0900.json")
+    with open(old_api, "w", encoding="utf-8") as f:
+        f.write('{"taken_at": "2026-01-01 09:00", "mode": "api", "channels": {}}')
+    os.utime(old_api, (0, 0))
     results = [
         run([S + "/portfolio.py", "check", "--file", pf, "--out", tmp + "/p.md"], 0, "台帳の点検（良い例は OK）"),
         run([S + "/portfolio.py", "check", "--file", E + "/portfolio_bad.json"], 2, "台帳の点検（悪い例は NG）"),
@@ -51,6 +56,9 @@ def main():
         run([S + "/yt_stats.py", "--portfolio", pf, "--dry-run", "--snapshots", snaps, "--out", tmp + "/s.md"], 0,
             "数字の取得（dry-run）"),
     ]
+    ok = not os.path.exists(old_api)
+    print("%s 取得から30日を過ぎた API の数字は消える" % ("OK " if ok else "NG "))
+    results.append(ok)
     shutil.rmtree(tmp, ignore_errors=True)
     n = sum(results)
     print("\n%d / %d 通りました" % (n, len(results)))

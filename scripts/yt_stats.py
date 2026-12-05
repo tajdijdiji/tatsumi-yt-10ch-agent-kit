@@ -13,6 +13,13 @@
 - 1回の呼び出しで最大50チャンネル。channels.list は1回 1 ユニット（公式「Quota Calculator」より）
 - 登録者数は公式の仕様で上3桁に丸められます。非公開設定のチャンネルは登録者数が返りません
 - スクレイピングはしません（公式 API だけ）
+
+保存のルール（YouTube API デベロッパー ポリシー、2026-12-05 原文確認 developers.google.com/youtube/terms/developer-policies）
+- API キーで取る数字は、自分のチャンネルでもログイン（OAuth）を通していないので「Non-Authorized Data」（IV 定義）
+- III.E.4.b・d: その統計は30日を超えて保存しない → 取得から30日を過ぎたスナップショットは実行のたびに消し、比べる相手は30日以内のものだけ
+- III.E.4.h: 新しい指標は作らない。出すのは API の値と「前回からの増減」（公式ガイドが使ってよい例に挙げる、増えた・減った数）だけ
+- III.E.2: チャンネルをまたいだ合計・順位は出さない（チャンネルごとに並べるだけ）
+- 30日より長い推移は、各チャンネルの YouTube Studio（またはログインして使う YouTube Analytics API）で見る
 """
 import argparse
 import glob
@@ -28,6 +35,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import KIT_ROOT, die, load_env, load_json, now_str, write_text  # noqa: E402
 
 API = "https://www.googleapis.com/youtube/v3/channels"
+RETENTION_DAYS = 30
 SAMPLE = os.path.join(KIT_ROOT, "examples", "api", "channels_list_sample.json")
 
 
@@ -57,6 +65,31 @@ def to_int(x):
         return int(x)
     except (TypeError, ValueError):
         return None
+
+
+def snapshot_time(path):
+    """スナップショットの取得時刻（ファイル名 YYYY-MM-DD_HHMM と更新日時の古いほう）。"""
+    t = os.path.getmtime(path)
+    try:
+        t = min(t, datetime.strptime(os.path.basename(path)[:15], "%Y-%m-%d_%H%M").timestamp())
+    except ValueError:
+        pass
+    return t
+
+
+def purge_old(folder, days=RETENTION_DAYS):
+    """取得から30日を過ぎた API のスナップショットを消す（dry-run の架空データは対象外）。消したパスを返す。"""
+    limit = datetime.now().timestamp() - min(days, RETENTION_DAYS) * 86400
+    gone = []
+    for f in sorted(glob.glob(os.path.join(folder, "*.json"))):
+        try:
+            mode = load_json(f).get("mode")
+        except Exception:
+            mode = None
+        if mode != "dry-run" and snapshot_time(f) < limit:
+            os.remove(f)
+            gone.append(f)
+    return gone
 
 
 def main():
@@ -92,7 +125,10 @@ def main():
             "views": to_int(st.get("viewCount")), "videos": to_int(st.get("videoCount"))}
 
     os.makedirs(a.snapshots, exist_ok=True)
-    prev_files = sorted(glob.glob(os.path.join(a.snapshots, "*.json")))
+    for g in purge_old(a.snapshots):
+        print("消しました（取得から%d日を過ぎた API の数字）: %s" % (RETENTION_DAYS, os.path.abspath(g)))
+    limit = datetime.now().timestamp() - RETENTION_DAYS * 86400
+    prev_files = [f for f in sorted(glob.glob(os.path.join(a.snapshots, "*.json"))) if snapshot_time(f) >= limit or a.dry_run]
     prev = load_json(prev_files[-1]) if prev_files else None
     fname = os.path.join(a.snapshots, datetime.now().strftime("%Y-%m-%d_%H%M") + ".json")
     with open(fname, "w", encoding="utf-8") as f:
@@ -106,7 +142,9 @@ def main():
 
     L = ["# チャンネル別の数字", "", "- 取った時刻: " + taken, "- 取り方: " + mode,
          "- API 呼び出し: %d 回（channels.list 1回 = 1 ユニット）" % calls,
-         "- 比べた相手: " + (prev["taken_at"] if prev else "なし（初回）"), ""]
+         "- 比べた相手: " + (prev["taken_at"] if prev else "なし（初回か、30日以内の記録が無い）"),
+         "- 数字は YouTube Data API の値そのまま。（+n）はこのキットが前回の値との差を計算したもので、YouTube の指標ではありません",
+         "- 取った数字は取得から%d日で消します（YouTube API デベロッパー ポリシー III.E.4.b・d）。チャンネルをまたいだ合計や順位は出しません" % RETENTION_DAYS, ""]
     for c in chs:
         cur = snap["channels"].get(c["youtube_channel_id"])
         if not cur:
